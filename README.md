@@ -82,7 +82,6 @@ Terraform, ArgoCD and Vault for drift detection, policy enforcement and secret r
 
 - 🥇 **Google Cloud Professional Cloud Security Engineer**
 - 🎮 Winner, Google Cloud Hero Challenge
-- ⭐ HSBC: Circle of Excellence · Pat on the Back · POET Engineering Champion · Headway 2025 Presenter
 - 📚 **Working towards:** CompTIA Security+ and AWS DevOps certification
 
 🎓 B.Tech in Computer Science and Engineering (Cybersecurity and Digital Forensics), VIT, 2022 · CGPA 8.89
@@ -95,6 +94,6 @@ Terraform, ArgoCD and Vault for drift detection, policy enforcement and secret r
 
 *Automating today for a secure tomorrow.*
 
-📝 Portfolio: coming soon
+📝 Portfolio: https://prachidixit-konboot.netlify.app/
 
 </div>
