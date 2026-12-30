@@ -84,7 +84,7 @@ Terraform, ArgoCD and Vault for drift detection, policy enforcement and secret r
 - 🎮 Winner, Google Cloud Hero Challenge
 - 📚 **Working towards:** CompTIA Security+ and AWS DevOps certification
 
-🎓 B.Tech in Computer Science and Engineering (Cybersecurity and Digital Forensics), VIT, 2022 · CGPA 8.89
+🎓 B.Tech in Computer Science and Engineering (Cybersecurity and Digital Forensics), VIT
 
 ## 📊 GitHub activity
 
