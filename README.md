@@ -1,91 +1,100 @@
-           
-# 👋 Hi, I'm Prachi Dixit!  
+<div align="center">
 
-![image](https://github.com/user-attachments/assets/ce2360e9-a9ac-4f32-acf6-0b2898433542)
+<img src="assets/terminal.svg" width="100%" alt="Prachi Dixit, DevOps and DevSecOps Engineer" />
 
-Welcome to my GitHub profile!
-<br>I'm a **Cybersecurity and DevSecOps Engineer** with a strong foundation in **Linux, Cloud Security, CI/CD Pipelines**, and **Vulnerability Management**. Currently, I'm on an exciting journey to blend **automation**, **monitoring**, and **secure infrastructure design** into my projects.  
+# Hi, I'm Prachi 👋
 
----
+### Engineering secure, scalable and automated cloud infrastructure
 
-## 🚀 About Me  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-42BFFF?style=for-the-badge)](https://www.linkedin.com/in/prachidixitkonboot)
+[![Email](https://img.shields.io/badge/Email-Say_hello-A3FF65?style=for-the-badge&logo=gmail&logoColor=black)](mailto:prachidixit.dev@gmail.com)
+![Location](https://img.shields.io/badge/Pune-India-A78BFA?style=for-the-badge)
 
-- 🌱 **Learning Focus:**  
-  Exploring **DevSecOps**, **Kubernetes**, **Infrastructure as Code (IaC)**, and **Zero Trust Security** while continuously sharpening my **Linux** and **shell scripting** skills.  
+</div>
 
-- 🎓 **Certifications:**  
-  - **Google Cloud Professional Cybersecurity Engineer**  
-  - Working towards **CompTIA Security+**  
-  - Preparing for **AWS DevOps Certificate**  
+## 🚀 About me
 
-- 💡 **Passionate About:**  
-  - Designing secure and efficient systems with **automation-first principles**.  
-  - Building innovative security solutions for **tech and startup ecosystems**.  
-  - Empowering organizations to implement **secure CI/CD pipelines** and **compliance frameworks**.  
+I'm a DevOps & DevSecOps Engineer with **4+ years** of experience on enterprise financial platforms at **HSBC** and **Accenture**. I automate infrastructure and delivery, and build security into the process.
 
-- 🌍 **Global Goals:**  
-  Aiming to work in the **European tech market**, settle in countries like **Germany**, **Sweden**, or **Luxembourg**, and bring global experiences to life.  
+- 🛡️ **Now:** Senior Analyst at Accenture, working on vulnerability and risk management
+- 🌱 **Learning:** Zero Trust security, Kubernetes, IaC, Linux and shell scripting
+- 🌍 **Open to:** DevOps and DevSecOps roles in the UK and Europe, including relocation
 
----
+## 📈 Impact
 
-## 🛠️ Tech Stack  
+<div align="center">
 
-### ⚙️ Tools & Platforms:  
-- **DevOps/CI-CD:** Jenkins, GitHub Actions, Control-M  
-- **Cloud Platforms:** GCP (Cloud Security), AWS  
-- **Monitoring:** Grafana, Prometheus  
-- **Languages:** Bash, C++, MySQL  
+| ⚡ 2 hrs → 5 min | 🔧 50% | ⏱️ 30% | ✅ 120+ |
+|:---:|:---:|:---:|:---:|
+| manual deployment effort | less manual patching | faster incident response | production changes |
 
-### 🔐 Security Expertise:  
-- Vulnerability management  
-- Secure CI/CD pipeline integration  
-- Cloud security governance  
+</div>
 
----
+## 🔁 Secure delivery
 
-# 📊 GitHub Activity Dashboard
+<img src="assets/pipeline.svg" width="100%" alt="DevSecOps pipeline" />
 
-<!-- Contribution Streak -->
-![GitHub Streak](https://streak-stats.demolab.com?user=konboot&theme=radical&hide_border=true)
+## 🛠️ Tech stack
 
-<!-- GitHub Stats -->
-<!-- [Prachi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=konboot&show_icons=true&theme=radical) -->
+<div align="center">
 
-<!-- Top Languages -->
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=konboot&layout=compact&theme=radical)
+<img src="https://skillicons.dev/icons?i=gcp,aws,azure,kubernetes,docker,terraform,ansible,jenkins,githubactions,gitlab,git,linux,redhat,bash,py,powershell,cpp,mysql,grafana,prometheus&perline=10" alt="GCP, AWS, Azure, Kubernetes, Docker, Terraform, Ansible, Jenkins, GitHub Actions, GitLab, Git, Linux, Red Hat, Bash, Python, PowerShell, C++, MySQL, Grafana, Prometheus" />
 
----
+</div>
 
-## 🚀 Current Projects
+| Area | Tools |
+|---|---|
+| **Delivery and GitOps** | Helm · ArgoCD · Azure DevOps · DevX Pipelines · Rundeck · Control-M |
+| **Security** | Veracode · OWASP ZAP · OPA · HashiCorp Vault · IAM/LDAP · TLS remediation |
+| **Observability and systems** | Loki · Windows Server · Apache HTTPD · Apache Tomcat · IBM MQ |
 
-| Repository                | Description                                         | Last Commit |
-|---------------------------|-----------------------------------------------------|-------------|
-| [**Automated-Log-File-Management**](https://github.com/konboot/Automated-Log-File-Management) |  Log Rotation, Compression, Deletion, Alerting | ![Last Commit](https://img.shields.io/github/last-commit/konboot/Automated-Log-File-Management) |
-| [**Shell-Scripting-Projects**](https://github.com/konboot/Shell-Scripting-Projects)         | Making small proejects in bash.     | ![Last Commit](https://img.shields.io/github/last-commit/konboot/Shell-Scripting-Projects) |
+## 🧩 Featured projects
 
+<details open>
+<summary><b>🔐 Full-stack DevSecOps pipeline</b></summary>
+<br>
 
----
+CI/CD with Terraform, Kubernetes and OPA, with SAST/DAST and container scanning to enforce compliance as code.
+</details>
 
+<details>
+<summary><b>🚨 AI-driven intrusion detection system</b></summary>
+<br>
 
----
+Kubernetes-based security monitoring with real-time log streaming, anomaly detection and Grafana alerting.
+</details>
 
-## 📈 Career Highlights  
+<details>
+<summary><b>☁️ Multi-cloud GitOps platform</b></summary>
+<br>
 
-- **DevOps at Current Company:** Specialized in **monitoring and observability**, handling vulnerabilities, and automating infrastructure management.  
-- **Upscaling Myself:** Making innovative projects in **DevOps with security automation** and governance.  
+Terraform, ArgoCD and Vault for drift detection, policy enforcement and secret rotation across AWS and GCP.
+</details>
 
----
+## 📂 Repositories
 
-## 🎯 Let's Connect!  
+| Repository | What it does | Last commit |
+|---|---|---|
+| [**Automated-Log-File-Management**](https://github.com/konboot/Automated-Log-File-Management) | Log rotation, compression, deletion and alerting | ![](https://img.shields.io/github/last-commit/konboot/Automated-Log-File-Management?color=A3FF65) |
+| [**Shell-Scripting-Projects**](https://github.com/konboot/Shell-Scripting-Projects) | Small projects in Bash | ![](https://img.shields.io/github/last-commit/konboot/Shell-Scripting-Projects?color=42BFFF) |
 
-- 💼 **LinkedIn:** [Prachi Dixit](https://www.linkedin.com/in/prachidixit)  
-- ✉️ **Email:** prachidixit.dev@gmail.com
-- 📝 **Portfolio:** [Coming Soon!]  
+## 🏆 Certifications and awards
 
----
+- 🥇 **Google Cloud Professional Cloud Security Engineer**
+- 🎮 Winner, Google Cloud Hero Challenge
+- ⭐ HSBC: Circle of Excellence · Pat on the Back · POET Engineering Champion · Headway 2025 Presenter
+- 📚 **Working towards:** CompTIA Security+ and AWS DevOps certification
 
-_"Automating today for a secure tomorrow."_  
-— Prachi Dixit  
+🎓 B.Tech in Computer Science and Engineering (Cybersecurity and Digital Forensics), VIT, 2022 · CGPA 8.89
 
+## 📊 GitHub activity
 
+<div align="center">
 
+![GitHub streak](https://streak-stats.demolab.com?user=konboot&theme=radical&hide_border=true)
+
+*Automating today for a secure tomorrow.*
+
+📝 Portfolio: coming soon
+
+</div>
